@@ -1,0 +1,29 @@
+export const COLORS = {
+  BG_TOP: 0x1a1a2e,
+  BG_BOTTOM: 0x16213e,
+  FLOOR_LIGHT: 0x3a3a5c,
+  FLOOR_LIGHT_ALT: 0x4a4a6c,
+  FLOOR_DARK: 0x2d2d4a,
+  FLOOR_DARK_ALT: 0x3d3d5a,
+  WALL_TOP: 0x5c5c8a,
+  WALL_LEFT: 0x3a3a5c,
+  WALL_RIGHT: 0x4a4a6c,
+  CRATE_TOP: 0xd4a574,
+  CRATE_SIDE: 0xb8864e,
+  CRATE_GLOW: 0xffd700,
+  TARGET_GLOW: 0x50fa7b,
+  PLAYER_BODY: 0x6c9fff,
+  PLAYER_ACCENT: 0x4a7aff,
+  PARTICLE_GOLD: 0xffd700,
+  PARTICLE_GREEN: 0x50fa7b,
+  PARTICLE_RED: 0xff6b6b,
+  PARTICLE_WHITE: 0xffffff,
+} as const;
+
+export const ISO = {
+  TILE_WIDTH: 64,
+  TILE_HEIGHT: 32,
+  WALL_HEIGHT: 96,
+  CRATE_HEIGHT: 48,
+  PLAYER_HEIGHT: 56,
+} as const;
